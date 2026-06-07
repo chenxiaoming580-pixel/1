@@ -1,0 +1,579 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF0000000000000000000001 /* MarsBoyDiaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000001 /* MarsBoyDiaryApp.swift */; };
+		BF0000000000000000000002 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000002 /* Category.swift */; };
+		BF0000000000000000000003 /* DiaryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000003 /* DiaryEntry.swift */; };
+		BF0000000000000000000004 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000004 /* PersistenceController.swift */; };
+		BF0000000000000000000005 /* CryptoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000005 /* CryptoService.swift */; };
+		BF0000000000000000000006 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000006 /* BackupService.swift */; };
+		BF0000000000000000000007 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000007 /* Theme.swift */; };
+		BF0000000000000000000008 /* DiaryListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000008 /* DiaryListViewModel.swift */; };
+		BF0000000000000000000009 /* EntryEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000009 /* EntryEditorViewModel.swift */; };
+		BF000000000000000000000A /* BackupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000A /* BackupViewModel.swift */; };
+		BF000000000000000000000B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000B /* ContentView.swift */; };
+		BF000000000000000000000C /* EntryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000C /* EntryListView.swift */; };
+		BF000000000000000000000D /* EntryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000D /* EntryEditorView.swift */; };
+		BF000000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000E /* SettingsView.swift */; };
+		BF000000000000000000000F /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE000000000000000000000F /* OnboardingView.swift */; };
+		BF0000000000000000000010 /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000010 /* ToastView.swift */; };
+		BF0000000000000000000011 /* CategoryBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000011 /* CategoryBadge.swift */; };
+		BF0000000000000000000012 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000012 /* ShareSheet.swift */; };
+		BF0000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000013 /* Assets.xcassets */; };
+		BF0000000000000000000015 /* PersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0000000000000000000015 /* PersistenceTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AAAA0000000000000000AB11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAAA0000000000000000AAAA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAAA0000000000000000AAC0;
+			remoteInfo = MarsBoyDiary;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FE0000000000000000000001 /* MarsBoyDiaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarsBoyDiaryApp.swift; sourceTree = "<group>"; };
+		FE0000000000000000000002 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		FE0000000000000000000003 /* DiaryEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryEntry.swift; sourceTree = "<group>"; };
+		FE0000000000000000000004 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		FE0000000000000000000005 /* CryptoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoService.swift; sourceTree = "<group>"; };
+		FE0000000000000000000006 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
+		FE0000000000000000000007 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FE0000000000000000000008 /* DiaryListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryListViewModel.swift; sourceTree = "<group>"; };
+		FE0000000000000000000009 /* EntryEditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryEditorViewModel.swift; sourceTree = "<group>"; };
+		FE000000000000000000000A /* BackupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupViewModel.swift; sourceTree = "<group>"; };
+		FE000000000000000000000B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FE000000000000000000000C /* EntryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryListView.swift; sourceTree = "<group>"; };
+		FE000000000000000000000D /* EntryEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryEditorView.swift; sourceTree = "<group>"; };
+		FE000000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FE000000000000000000000F /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FE0000000000000000000010 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		FE0000000000000000000011 /* CategoryBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBadge.swift; sourceTree = "<group>"; };
+		FE0000000000000000000012 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		FE0000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE0000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE0000000000000000000015 /* PersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceTests.swift; sourceTree = "<group>"; };
+		AAAA0000000000000000AAD0 /* MarsBoyDiary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MarsBoyDiary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAAA0000000000000000AAD1 /* MarsBoyDiaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MarsBoyDiaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAAA0000000000000000AAE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA0000000000000000AAE4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAAA0000000000000000AAB0 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA0000000000000000AC00 /* MarsBoyDiary */,
+				AAAA0000000000000000AC01 /* MarsBoyDiaryTests */,
+				AAAA0000000000000000AAB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AAB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA0000000000000000AAD0 /* MarsBoyDiary.app */,
+				AAAA0000000000000000AAD1 /* MarsBoyDiaryTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC00 /* MarsBoyDiary */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA0000000000000000AC10 /* App */,
+				AAAA0000000000000000AC11 /* Models */,
+				AAAA0000000000000000AC12 /* Persistence */,
+				AAAA0000000000000000AC13 /* Services */,
+				AAAA0000000000000000AC14 /* Theme */,
+				AAAA0000000000000000AC15 /* ViewModels */,
+				AAAA0000000000000000AC16 /* Views */,
+				AAAA0000000000000000AC18 /* Resources */,
+				FE0000000000000000000014 /* Info.plist */,
+			);
+			path = MarsBoyDiary;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC10 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000001 /* MarsBoyDiaryApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC11 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000002 /* Category.swift */,
+				FE0000000000000000000003 /* DiaryEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC12 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000004 /* PersistenceController.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC13 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000005 /* CryptoService.swift */,
+				FE0000000000000000000006 /* BackupService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC14 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000007 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC15 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000008 /* DiaryListViewModel.swift */,
+				FE0000000000000000000009 /* EntryEditorViewModel.swift */,
+				FE000000000000000000000A /* BackupViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC16 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FE000000000000000000000B /* ContentView.swift */,
+				FE000000000000000000000C /* EntryListView.swift */,
+				FE000000000000000000000D /* EntryEditorView.swift */,
+				FE000000000000000000000E /* SettingsView.swift */,
+				FE000000000000000000000F /* OnboardingView.swift */,
+				AAAA0000000000000000AC17 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC17 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000010 /* ToastView.swift */,
+				FE0000000000000000000011 /* CategoryBadge.swift */,
+				FE0000000000000000000012 /* ShareSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC18 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000013 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AAAA0000000000000000AC01 /* MarsBoyDiaryTests */ = {
+			isa = PBXGroup;
+			children = (
+				FE0000000000000000000015 /* PersistenceTests.swift */,
+			);
+			path = MarsBoyDiaryTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAAA0000000000000000AAC0 /* MarsBoyDiary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAA0000000000000000AAF0 /* Build configuration list for PBXNativeTarget "MarsBoyDiary" */;
+			buildPhases = (
+				AAAA0000000000000000AAE0 /* Sources */,
+				AAAA0000000000000000AAE2 /* Frameworks */,
+				AAAA0000000000000000AAE1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MarsBoyDiary;
+			productName = MarsBoyDiary;
+			productReference = AAAA0000000000000000AAD0 /* MarsBoyDiary.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AAAA0000000000000000AAC1 /* MarsBoyDiaryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAA0000000000000000AAF1 /* Build configuration list for PBXNativeTarget "MarsBoyDiaryTests" */;
+			buildPhases = (
+				AAAA0000000000000000AAE3 /* Sources */,
+				AAAA0000000000000000AAE4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAAA0000000000000000AB10 /* PBXTargetDependency */,
+			);
+			name = MarsBoyDiaryTests;
+			productName = MarsBoyDiaryTests;
+			productReference = AAAA0000000000000000AAD1 /* MarsBoyDiaryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAAA0000000000000000AAAA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					AAAA0000000000000000AAC0 = {
+						CreatedOnToolsVersion = 14.0;
+					};
+					AAAA0000000000000000AAC1 = {
+						CreatedOnToolsVersion = 14.0;
+						TestTargetID = AAAA0000000000000000AAC0;
+					};
+				};
+			};
+			buildConfigurationList = AAAA0000000000000000AAF2 /* Build configuration list for PBXProject "MarsBoyDiary" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AAAA0000000000000000AAB0 /* Main */;
+			productRefGroup = AAAA0000000000000000AAB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAAA0000000000000000AAC0 /* MarsBoyDiary */,
+				AAAA0000000000000000AAC1 /* MarsBoyDiaryTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAAA0000000000000000AAE1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAAA0000000000000000AAE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000001 /* MarsBoyDiaryApp.swift in Sources */,
+				BF0000000000000000000002 /* Category.swift in Sources */,
+				BF0000000000000000000003 /* DiaryEntry.swift in Sources */,
+				BF0000000000000000000004 /* PersistenceController.swift in Sources */,
+				BF0000000000000000000005 /* CryptoService.swift in Sources */,
+				BF0000000000000000000006 /* BackupService.swift in Sources */,
+				BF0000000000000000000007 /* Theme.swift in Sources */,
+				BF0000000000000000000008 /* DiaryListViewModel.swift in Sources */,
+				BF0000000000000000000009 /* EntryEditorViewModel.swift in Sources */,
+				BF000000000000000000000A /* BackupViewModel.swift in Sources */,
+				BF000000000000000000000B /* ContentView.swift in Sources */,
+				BF000000000000000000000C /* EntryListView.swift in Sources */,
+				BF000000000000000000000D /* EntryEditorView.swift in Sources */,
+				BF000000000000000000000E /* SettingsView.swift in Sources */,
+				BF000000000000000000000F /* OnboardingView.swift in Sources */,
+				BF0000000000000000000010 /* ToastView.swift in Sources */,
+				BF0000000000000000000011 /* CategoryBadge.swift in Sources */,
+				BF0000000000000000000012 /* ShareSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA0000000000000000AAE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000015 /* PersistenceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AAAA0000000000000000AB10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAAA0000000000000000AAC0 /* MarsBoyDiary */;
+			targetProxy = AAAA0000000000000000AB11 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AAAA0000000000000000AB04 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAAA0000000000000000AB05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AAAA0000000000000000AB00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MarsBoyDiary/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marsboy.diary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AAAA0000000000000000AB01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MarsBoyDiary/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marsboy.diary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAAA0000000000000000AB02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marsboy.diaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MarsBoyDiary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MarsBoyDiary";
+			};
+			name = Debug;
+		};
+		AAAA0000000000000000AB03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marsboy.diaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MarsBoyDiary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MarsBoyDiary";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAAA0000000000000000AAF2 /* Build configuration list for PBXProject "MarsBoyDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA0000000000000000AB04 /* Debug */,
+				AAAA0000000000000000AB05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAA0000000000000000AAF0 /* Build configuration list for PBXNativeTarget "MarsBoyDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA0000000000000000AB00 /* Debug */,
+				AAAA0000000000000000AB01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAA0000000000000000AAF1 /* Build configuration list for PBXNativeTarget "MarsBoyDiaryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA0000000000000000AB02 /* Debug */,
+				AAAA0000000000000000AB03 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAAA0000000000000000AAAA /* Project object */;
+}
